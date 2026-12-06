@@ -1,0 +1,190 @@
+import { StyleSheet } from "react-native";
+import { BorderRadius, BorderWidth, BrandColors, Spacing, Typography } from "@/shared/theme";
+
+export const styles = StyleSheet.create({
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: "rgba(5, 39, 80, 0.45)",
+    justifyContent: "center",
+    padding: Spacing.xl,
+  },
+  modalContainer: {
+    borderRadius: 18,
+    padding: Spacing.base,
+    maxHeight: "88%",
+    alignSelf: "center",
+    width: "100%",
+    maxWidth: 420,
+  },
+  bodyScroll: {
+    paddingVertical: Spacing.xs,
+  },
+  combinedNoticeCard: {
+    backgroundColor: "#FEF2F2",
+    borderRadius: BorderRadius.md,
+    borderWidth: 1,
+    borderColor: "#FECACA",
+    padding: Spacing.md,
+    marginBottom: Spacing.md,
+    gap: 6,
+  },
+  combinedNoticeHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    marginBottom: 2,
+  },
+  combinedNoticeTitle: {
+    color: "#DC2626",
+    fontSize: Typography.fontSize.sm,
+    fontWeight: Typography.fontWeight.bold,
+  },
+  combinedNoticeSub: {
+    color: "#991B1B",
+    fontSize: 11,
+    lineHeight: 16,
+    marginBottom: 2,
+  },
+  noticeBulletList: {
+    gap: 6,
+    marginTop: 2,
+  },
+  noticeBulletItem: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+    gap: 6,
+  },
+  bulletDot: {
+    width: 5,
+    height: 5,
+    borderRadius: 3,
+    backgroundColor: "#DC2626",
+    marginTop: 6,
+  },
+  noticeBulletText: {
+    fontSize: Typography.fontSize.xs,
+    color: "#7F1D1D",
+    lineHeight: 17,
+    flex: 1,
+  },
+  reasonSection: {
+    marginBottom: Spacing.md,
+  },
+  reasonHeaderRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: 6,
+  },
+  reasonLabel: {
+    fontSize: Typography.fontSize.xs + 1,
+    fontWeight: Typography.fontWeight.semiBold,
+  },
+  reasonRequiredBadge: {
+    fontSize: 10,
+    color: "#DC2626",
+    fontWeight: Typography.fontWeight.bold,
+  },
+  chipsContainer: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 6,
+    marginBottom: Spacing.xs,
+  },
+  chip: {
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+    borderRadius: 14,
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
+    backgroundColor: "#F8FAFC",
+  },
+  chipSelected: {
+    borderColor: "#DC2626",
+    backgroundColor: "#FEF2F2",
+  },
+  chipText: {
+    fontSize: 11,
+    color: "#475569",
+    fontWeight: Typography.fontWeight.medium,
+  },
+  chipTextSelected: {
+    color: "#DC2626",
+    fontWeight: Typography.fontWeight.bold,
+  },
+  reasonInput: {
+    borderWidth: 1,
+    borderRadius: BorderRadius.md,
+    padding: Spacing.sm,
+    fontSize: Typography.fontSize.xs + 0.5,
+    minHeight: 70,
+    textAlignVertical: "top",
+    marginTop: 6,
+  },
+  charCount: {
+    fontSize: 10,
+    color: "#94A3B8",
+    textAlign: "right",
+    marginTop: 4,
+  },
+  confirmRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: Spacing.sm,
+    paddingVertical: Spacing.xs,
+    marginBottom: Spacing.md,
+  },
+  checkbox: {
+    width: 22,
+    height: 22,
+    borderRadius: 6,
+    borderWidth: 2,
+    borderColor: "#94A3B8",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  checkboxChecked: {
+    backgroundColor: "#DC2626",
+    borderColor: "#DC2626",
+  },
+  confirmLabel: {
+    flex: 1,
+    fontSize: Typography.fontSize.xs + 0.5,
+    fontWeight: Typography.fontWeight.medium,
+    lineHeight: 18,
+  },
+  buttonRow: {
+    flexDirection: "row",
+    gap: Spacing.sm,
+    marginTop: Spacing.xs,
+  },
+  cancelBtn: {
+    flex: 1,
+    height: 46,
+    borderRadius: BorderRadius.md,
+    borderWidth: BorderWidth.thin,
+    borderColor: "#CBD5E1",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  cancelBtnText: {
+    fontSize: Typography.fontSize.sm + 1,
+    fontWeight: Typography.fontWeight.bold,
+  },
+  deleteBtn: {
+    flex: 1,
+    height: 46,
+    borderRadius: BorderRadius.md,
+    backgroundColor: "#DC2626",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  deleteBtnDisabled: {
+    backgroundColor: "#FCA5A5",
+  },
+  deleteBtnText: {
+    color: BrandColors.WHITE,
+    fontSize: Typography.fontSize.sm,
+    fontWeight: Typography.fontWeight.bold,
+  },
+});

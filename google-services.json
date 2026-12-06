@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "596106160970",
+    "project_id": "finsols",
+    "storage_bucket": "finsols.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596106160970:android:596e6eb9087f0566c32fb3",
+        "android_client_info": {
+          "package_name": "com.finsolz.finapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkICMIugCGmwuK0_YEC33ryUNvj9F4zMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

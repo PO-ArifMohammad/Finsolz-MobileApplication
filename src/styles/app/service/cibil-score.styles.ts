@@ -1,0 +1,187 @@
+import { StyleSheet, Platform } from "react-native";
+import { Spacing, Typography, BorderRadius } from "@/shared/theme";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#F8F9FE",
+  },
+  headerBar: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingHorizontal: Spacing.base,
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: "rgba(0, 0, 0, 0.05)",
+    backgroundColor: "#FFFFFF",
+  },
+  backBtn: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: "#FFFFFF",
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
+    ...Platform.select({
+      ios: {
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 1 },
+        shadowOpacity: 0.05,
+        shadowRadius: 2,
+      },
+      android: {
+        elevation: 1,
+      },
+    }),
+  },
+  headerTitle: {
+    fontSize: 17,
+    fontWeight: "800",
+    color: "#0F172A",
+    letterSpacing: -0.2,
+  },
+  headerSpacer: {
+    width: 38,
+  },
+  scrollContent: {
+    paddingHorizontal: Spacing.base,
+    paddingTop: 14,
+    paddingBottom: 40,
+  },
+
+  /* Action Buttons */
+  actionSection: {
+    marginTop: 24,
+    gap: 16,
+    alignItems: "center",
+  },
+  viewReportBtn: {
+    width: "100%",
+    backgroundColor: "#082B59",
+    borderRadius: 18,
+    paddingVertical: 15,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 8,
+    shadowColor: "#082B59",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.15,
+    shadowRadius: 10,
+    elevation: 3,
+  },
+  viewReportBtnText: {
+    color: "#FFFFFF",
+    fontSize: 15,
+    fontWeight: "800",
+    letterSpacing: 0.2,
+  },
+  raiseIssueRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 6,
+  },
+  raiseIssueText: {
+    fontSize: 13,
+    fontWeight: "500",
+    color: "#64748B",
+  },
+  raiseIssueLink: {
+    fontSize: 13,
+    fontWeight: "800",
+    color: "#2563EB",
+    textDecorationLine: "underline",
+  },
+
+  /* Error State Card */
+  errorCard: {
+    backgroundColor: "#FFFFFF",
+    borderRadius: 24,
+    borderWidth: 1.2,
+    borderColor: "#FECACA",
+    padding: 24,
+    alignItems: "center",
+    marginVertical: 40,
+    shadowColor: "#DC2626",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.08,
+    shadowRadius: 12,
+    elevation: 2,
+  },
+  errorIconBox: {
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: "#FEF2F2",
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: 14,
+  },
+  errorTitle: {
+    fontSize: 17,
+    fontWeight: "800",
+    color: "#991B1B",
+    marginBottom: 6,
+    textAlign: "center",
+  },
+  errorDesc: {
+    fontSize: 13,
+    fontWeight: "500",
+    color: "#64748B",
+    textAlign: "center",
+    lineHeight: 19,
+    marginBottom: 20,
+  },
+  retryBtn: {
+    backgroundColor: "#082B59",
+    paddingHorizontal: 28,
+    paddingVertical: 12,
+    borderRadius: 14,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+  },
+  retryBtnText: {
+    color: "#FFFFFF",
+    fontSize: 14,
+    fontWeight: "700",
+  },
+
+  /* No Credit History State */
+  noHistoryCard: {
+    backgroundColor: "#FFFFFF",
+    borderRadius: 24,
+    borderWidth: 1.2,
+    borderColor: "#E2E8F0",
+    padding: 24,
+    alignItems: "center",
+    marginVertical: 30,
+  },
+  noHistoryIconBox: {
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: "#EFF6FF",
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: 14,
+  },
+  noHistoryTitle: {
+    fontSize: 18,
+    fontWeight: "800",
+    color: "#0F172A",
+    marginBottom: 6,
+    textAlign: "center",
+  },
+  noHistoryDesc: {
+    fontSize: 13,
+    fontWeight: "500",
+    color: "#64748B",
+    textAlign: "center",
+    lineHeight: 19,
+  },
+});
